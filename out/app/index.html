@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PriceLedger Apex — Black Friday Deal Finder</title>
+<meta name="description" content="91 verified Black Friday and Cyber Monday deals with honest verdicts, checked 28 Nov 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="brand">
+      <div class="logo">PL<span>▲</span></div>
+      <div>
+        <h1>PriceLedger <b>Apex</b></h1>
+        <p class="tag">Black Friday deal ledger — every price checked, every verdict honest.</p>
+      </div>
+    </div>
+    <div class="mast-meta">
+      <div class="big-count"><b>91</b> verified deals</div>
+      <div class="checked">Last checked 28 Nov 2026 · 8 stores</div>
+    </div>
+  </div>
+  <div class="strip" id="strip" aria-label="Verdict counts"></div>
+  <nav class="tabs">
+    <a id="nav-list" href="#/" class="on">Deal board</a>
+    <a id="nav-showdowns" href="#/showdowns">Store showdowns</a>
+  </nav>
+</header>
+
+<section class="filters" id="filters" aria-label="Find a deal">
+  <input id="q" type="search" placeholder="Search deals — try “headphones”, “TV”, “Lego”…" aria-label="Search deals">
+  <div class="chips" id="cats" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store <select id="shop" aria-label="Store"></select></label>
+    <label>Discount <select id="min" aria-label="Minimum discount"></select></label>
+    <label>Sort <select id="sort" aria-label="Sort order"></select></label>
+  </div>
+  <p class="count" id="count"></p>
+</section>
+
+<main id="app" class="board"></main>
+
+<footer>
+  <p><b>Honesty note.</b> “Usual price” is the price the product actually sold at before Black Friday, not a made-up list price. A NEW LOW means the lowest price seen anywhere this season; a FAKE SALE means the “was” price was inflated. Prices move fast — always re-check the store page before buying. Prices were read from live store listings and Black Friday roundups on 28 Nov 2026 (WIB). This site earns nothing from the links; store links go to each store’s own search for the product.</p>
+  <p>PriceLedger Apex · Black Friday 2026 · 91 deals · 8 stores · 16 store showdowns</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

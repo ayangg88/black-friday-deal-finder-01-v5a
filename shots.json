@@ -1,0 +1,28 @@
+{
+  "shots": {
+    "1-board": {
+      "file": "1-board.jpg",
+      "width": 1280,
+      "height": 800,
+      "bytes": 195317
+    },
+    "2-showdowns": {
+      "file": "2-showdowns.jpg",
+      "width": 1280,
+      "height": 800,
+      "bytes": 117590
+    },
+    "3-deal": {
+      "file": "3-deal.jpg",
+      "width": 1280,
+      "height": 800,
+      "bytes": 105877
+    },
+    "4-board-phone": {
+      "file": "4-board-phone.jpg",
+      "width": 390,
+      "height": 844,
+      "bytes": 60909
+    }
+  }
+}
